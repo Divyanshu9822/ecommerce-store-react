@@ -1,9 +1,9 @@
 {
   "files": {
-    "main.js": "/reactjs-e-commerce/static/js/main.5c540ba1.js",
-    "static/media/cart.png": "/reactjs-e-commerce/static/media/cart.fb2d06efce41157ae83b.png",
-    "index.html": "/reactjs-e-commerce/index.html",
-    "main.5c540ba1.js.map": "/reactjs-e-commerce/static/js/main.5c540ba1.js.map"
+    "main.js": "/ecommerce-store-react/static/js/main.5c540ba1.js",
+    "static/media/cart.png": "/ecommerce-store-react/static/media/cart.fb2d06efce41157ae83b.png",
+    "index.html": "/ecommerce-store-react/index.html",
+    "main.5c540ba1.js.map": "/ecommerce-store-react/static/js/main.5c540ba1.js.map"
   },
   "entrypoints": [
     "static/js/main.5c540ba1.js"
